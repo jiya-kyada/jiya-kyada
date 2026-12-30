@@ -23,9 +23,9 @@
 <h1>🔭 Currently Learning <h1/>
   
 <h4 align="left">
-🤖 Deep Learning — Exploring deep learning concepts, neural networks, model architectures, and hands-on coding practices.
-⚙️ DevOps — Learning modern DevOps practices, CI/CD pipelines, version control, automation, and deployment workflows.
-💻 Database Management — Strengthening database fundamentals, SQL querying, database design, optimization, and efficient data management.
+🤖 Deep Learning — Exploring deep learning concepts, neural networks, model architectures, and hands-on coding practices. <br/>
+⚙️ DevOps — Learning modern DevOps practices, CI/CD pipelines, version control, automation, and deployment workflows. <br/>
+💻 Database Management — Strengthening database fundamentals, SQL querying, database design, optimization, and efficient data management. <br/>
 🛠️ Software Development — Improving coding practices, problem-solving skills, and building practical, scalable software solutions.
 </h4>
 
