@@ -23,10 +23,10 @@
 <h1>🔭 Currently Learning <h1/>
   
 <h4 align="left">
-⚙️ .NET & Software Development — Deepening my understanding of the .NET ecosystem and modern development practices.<br/>
-🤖 Machine Learning — Exploring machine learning concepts, algorithms, and practical applications.<br/>
-💻 Data Structures & Algorithms — Building strong problem-solving skills and improving algorithmic thinking.<br/>
-🗄️ Advanced SQL — Learning advanced querying techniques, optimization, complex joins, window functions, CTEs, and database concepts.
+🤖 Deep Learning — Exploring deep learning concepts, neural networks, model architectures, and hands-on coding practices.
+⚙️ DevOps — Learning modern DevOps practices, CI/CD pipelines, version control, automation, and deployment workflows.
+💻 Database Management — Strengthening database fundamentals, SQL querying, database design, optimization, and efficient data management.
+🛠️ Software Development — Improving coding practices, problem-solving skills, and building practical, scalable software solutions.
 </h4>
 
 <br/>
