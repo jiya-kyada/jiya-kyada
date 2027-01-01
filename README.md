@@ -1,4 +1,4 @@
-<a id="top"></a>
+[<a id="top"></a>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1B3A5C,100:2E9EF7&height=180&section=header&reversal=true&text=Hello%20%F0%9F%91%8B%2C%20I%27m%20Jiya%20Kyada&fontSize=42&fontColor=FFFFFF&fontAlign=50&fontAlignY=38&desc=B.Tech%20CSE%20Student%20%7C%20Full-Stack%20%26%20UI%2FUX%20Developer&descSize=18&descAlign=50&descAlignY=62" alt="Jiya Kyada Header Banner" />
@@ -243,3 +243,4 @@ Uncomment after enabling .github/workflows/activity-graph.yml:
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,50:1B3A5C,100:0D1117&height=100&section=footer" alt="Footer Banner" />
 </div>
+](https://github.com/jiya-kyada)
