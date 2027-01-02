@@ -85,25 +85,29 @@
 # <a id="stats"></a>📊 My Stats & Contributions
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jiya-kyada&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img width="800" src="https://github-readme-streak-stats.herokuapp.com/?user=jiya-kyada&theme=dark&hide_border=false&background=0D1117&border=30363D&stroke=30363D&ring=2E9EF7&fire=79C0FF&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=2E9EF7&sideLabels=8B949E&dates=8B949E&border_radius=10&card_width=800" alt="GitHub Streak" />
 </p>
 
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=jiya-kyada&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=jiya-kyada&layout=compact&theme=github_dark&hide_border=false&langs_count=6" height="175" alt="Top Languages" />
-</div>
+<p align="center">
+  <img width="460" src="https://github-readme-stats.shion.dev/api?username=jiya-kyada&show_icons=true&include_all_commits=true&count_private=false&bg_color=0D1117&border_color=30363D&title_color=2E9EF7&icon_color=2E9EF7&text_color=C9D1D9&ring_color=2E9EF7&border_radius=10&card_width=460" alt="GitHub Stats" />
+  &nbsp;
+  <img width="330" src="https://github-readme-stats.shion.dev/api/top-langs/?username=jiya-kyada&layout=compact&langs_count=8&bg_color=0D1117&border_color=30363D&title_color=2E9EF7&text_color=C9D1D9&border_radius=10&card_width=330" alt="Top Languages" />
+</p>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jiya-kyada&radius=16&theme=github-dark&area=true&order=5&hide_title=true&hide_border=true" height="300" alt="Activity Graph" />
-</div>
+<p align="center">
+  <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=jiya-kyada&bg_color=0D1117&border_color=30363D&color=C9D1D9&title_color=2E9EF7&line=2E9EF7&point=79C0FF&area=true&area_color=2E9EF7&radius=10&hide_border=false&hide_title=false&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" />
+</p>
 
 <details>
   <summary><b>🔝 View Top Contributed Repositories</b></summary>
   <br/>
-  <div align="center">
-    <img src="https://github-contributor-stats.vercel.app/api?username=jiya-kyada&limit=5&theme=github_dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
-  </div>
+  <p align="center">
+    <img width="520" src="https://github-contributor-stats.vercel.app/api?username=jiya-kyada&limit=5&theme=github_dark&hide_border=false&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
+  </p>
 </details>
+
+<br/>
+<hr/>
 
 <br/>
 <hr/>
