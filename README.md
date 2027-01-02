@@ -28,7 +28,7 @@
   <a href="#tech-overview"><img src="https://img.shields.io/badge/Tech_Stack-0D1117?style=for-the-badge&logo=stackblitz&logoColor=2E9EF7" alt="Tech Overview" /></a>
   <a href="#stats"><img src="https://img.shields.io/badge/Stats-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=2E9EF7" alt="Stats" /></a>
   <a href="#snake"><img src="https://img.shields.io/badge/Snake-0D1117?style=for-the-badge&logo=git&logoColor=2E9EF7" alt="Contribution Snake" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/Connect-2E9EF7?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Connect" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/Connect-0D1117?style=for-the-badge&logo=gmail&logoColor=2E9EF7" alt="Connect" /></a>
 </p>
 
 <h1 align="left"><a id="about-me"></a>👋 About me</h1>
