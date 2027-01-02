@@ -149,7 +149,10 @@
 </div>
 
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=gradient" alt="Footer Banner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:161B22,50:132A46,100:161B22" />
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:F6F8FA,50:DDF4FF,100:F6F8FA" />
+    <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:161B22,50:132A46,100:161B22" alt="Footer Banner" />
+  </picture>
 </div>
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
