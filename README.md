@@ -13,12 +13,12 @@
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jiya-kyada&label=Profile%20Views&color=2E9EF7&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=jiya-kyada&label=PROFILE+VIEWS&color=2E9EF7&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/jiya-kyada?tab=followers">
-    <img src="https://img.shields.io/github/followers/jiya-kyada?label=Followers&style=flat&color=2E9EF7" alt="followers" />
+    <img src="https://img.shields.io/github/followers/jiya-kyada?label=FOLLOWERS&style=for-the-badge&color=2E9EF7" alt="Followers" />
   </a>
   <a href="https://github.com/jiya-kyada?tab=repositories">
-    <img src="https://img.shields.io/github/stars/jiya-kyada?label=Stars&style=flat&color=2E9EF7" alt="stars" />
+    <img src="https://img.shields.io/github/stars/jiya-kyada?label=STARS&style=for-the-badge&color=2E9EF7" alt="Stars" />
   </a>
 </p>
 
