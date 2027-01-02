@@ -140,10 +140,6 @@
   </a>
 </p>
 
-<p align="left">
-  📩 Direct email: <code>jiyakyada06@gmail.com</code>
-</p>
-
 <hr/>
 
 <p align="right"><a href="#top">⬆️ Back to top</a></p>
