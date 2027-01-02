@@ -12,7 +12,7 @@
 </div>
 <br/>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=jiya-kyada&label=PROFILE+VIEWS&color=2E9EF7&style=for-the-badge" alt="Profile Views" />
   <a href="https://github.com/jiya-kyada?tab=followers">
     <img src="https://img.shields.io/github/followers/jiya-kyada?label=FOLLOWERS&style=for-the-badge&color=2E9EF7" alt="Followers" />
@@ -20,15 +20,15 @@
   <a href="https://github.com/jiya-kyada?tab=repositories">
     <img src="https://img.shields.io/github/stars/jiya-kyada?label=STARS&style=for-the-badge&color=2E9EF7" alt="Stars" />
   </a>
-</p>
+</p> -->
 
 <p align="center">
-  <a href="#about-me">About Me</a> •
-  <a href="#currently-learning">Currently Learning</a> •
-  <a href="#tech-overview">Tech Overview</a> •
-  <a href="#stats">Stats</a> •
-  <a href="#snake">Snake</a> •
-  <a href="#connect">Connect</a>
+  <a href="#about-me"><img src="https://img.shields.io/badge/About_Me-0D1117?style=for-the-badge&logo=githubsponsors&logoColor=2E9EF7" alt="About Me" /></a>
+  <a href="#currently-learning"><img src="https://img.shields.io/badge/Learning-0D1117?style=for-the-badge&logo=googlescholar&logoColor=2E9EF7" alt="Currently Learning" /></a>
+  <a href="#tech-overview"><img src="https://img.shields.io/badge/Tech_Stack-0D1117?style=for-the-badge&logo=stackblitz&logoColor=2E9EF7" alt="Tech Overview" /></a>
+  <a href="#stats"><img src="https://img.shields.io/badge/Stats-0D1117?style=for-the-badge&logo=chartdotjs&logoColor=2E9EF7" alt="Stats" /></a>
+  <a href="#snake"><img src="https://img.shields.io/badge/Snake-0D1117?style=for-the-badge&logo=git&logoColor=2E9EF7" alt="Contribution Snake" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/Connect-2E9EF7?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Connect" /></a>
 </p>
 
 <h1 align="left"><a id="about-me"></a>👋 About me</h1>
