@@ -142,7 +142,11 @@
 
 <hr/>
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right">
+  <a href="#top">
+    <img src="https://img.shields.io/badge/Back_to_Top-%E2%86%91-2E9EF7?style=for-the-badge&labelColor=0D1117" alt="Back to top" />
+  </a>
+</p>
 
 <div align="center">
   <h3>
