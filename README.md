@@ -97,15 +97,6 @@
 <p align="center">
   <img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=jiya-kyada&bg_color=0D1117&border_color=30363D&color=C9D1D9&title_color=2E9EF7&line=2E9EF7&point=79C0FF&area=true&area_color=2E9EF7&radius=10&hide_border=false&hide_title=false&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" />
 </p>
-
-<details>
-  <summary><b>🔝 View Top Contributed Repositories</b></summary>
-  <br/>
-  <p align="center">
-    <img width="520" src="https://github-contributor-stats.vercel.app/api?username=jiya-kyada&limit=5&theme=github_dark&hide_border=false&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
-  </p>
-</details>
-
 <br/>
 <hr/>
 
