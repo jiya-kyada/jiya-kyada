@@ -99,9 +99,7 @@
 </p>
 <br/>
 <hr/>
-
 <br/>
-<hr/>
 
 # <a id="snake"></a>🐍 Contribution Snake
 
